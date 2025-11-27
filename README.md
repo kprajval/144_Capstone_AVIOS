@@ -1,11 +1,3 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>AVIOS – AI-Driven Virtual Intelligent Operating System</title>
-</head>
-<body>
-
 <h1>AI-Driven Virtual Intelligent Operating System (AVIOS)</h1>
 <h2>Capstone Project – Full Documentation</h2>
 
@@ -86,12 +78,6 @@ efficiency and responsiveness.
     <li>Linux-based OS recommended for simulation</li>
 </ul>
 
-<h3>Hardware Requirements</h3>
-<ul>
-    <li>Minimum 4 GB RAM</li>
-    <li>Multi-core CPU recommended for scheduling simulation</li>
-</ul>
-
 <p>Tests verified on Kali Linux and VMware-based virtual machines.</p>
 
 <hr>
@@ -169,9 +155,3 @@ efficiency and responsiveness.
     <li>Machine learning components may require multiple training iterations for stable outputs.</li>
 </ul>
 
-<hr>
-
-<h2>End of Documentation</h2>
-
-</body>
-</html>
